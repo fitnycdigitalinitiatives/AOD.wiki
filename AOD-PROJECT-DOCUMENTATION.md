@@ -5,7 +5,7 @@ FIT IT provides us with a server running Redhat and a basic LAMP stack. Log into
 
 `sudo yum install php-common php-gd php-mbstring php-mcrypt php-devel php-xml`
 
-Omeka is installed on Redhat following the directions [here](http://omeka.org/codex/Install_on_Fedora) for installing on Fedora (Fedora is a sort of open-source version of Redhat, so most of the instructions work for both). However, we do not need to begin at the first step because they have been completed by FIT IT when creating the server. Start by creating a new MYSQL database beginning with the step "login to MYSQL as root" in step 7. Download the latest 2.* Omeka version (potential 3.* version may not be compatible with our theme) at [omeka.org](http://omeka.org) into /var/www/html/ and configure according to instructions provided by Omeka. To download and unzip, you may need to install wget and unzip; run:
+Omeka is installed on Redhat following the directions [here](http://omeka.org/codex/Install_on_Fedora) for installing on Fedora (Fedora is a sort of open-source version of Redhat, so most of the instructions work for both). However, we do not need to begin at the first step because they have been completed by FIT IT when creating the server. Start by creating a new MYSQL database beginning with the step "login to MYSQL as root" in step 7. Download the latest 2.* Omeka version (potential 3.* version may not be compatible with our theme) at [omeka.org](http://omeka.org) into `/var/www/html/` and configure according to instructions provided by Omeka. To download and unzip, you may need to install wget and unzip; run:
 
 `sudo yum install wget unzip`
 
