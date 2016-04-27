@@ -95,6 +95,10 @@ The Item Type must be "Moving Image" and the Collections ('Channels') will need 
 
 ## MANAGING THE SITE
 
+For a general overview of using Omeka, please visit the official [documentation](http://omeka.org/codex/Documentation). 
+
+The important distinction between a generic Omeka installation and the installation customized for Archive on Demand is that normally Omeka imports both metadata and digital objects into its system. For 
+
 ### IMPORTING NEW DATA/VIDEOS
 
 New data/videos can be added as explained above by uploading CSV files with new data like that of the master spreadsheet.
