@@ -1,3 +1,3 @@
-# Archive on Demand Project Documentation
+## Archive on Demand Project Documentation
 
 Archive on Demand is an online video platform created by the FIT Library that makes videos of lectures and events that occur on campus available online to the FIT community and the general public. Originally built using Wordpress, this wiki documents the 2016 project to rebuild Archive on Demand on the Omeka platform. This new platform facilitates better management of digital objects and their accompanying metadata.
