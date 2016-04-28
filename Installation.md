@@ -1,5 +1,6 @@
-## INSTALLATION
 WARNING: FIT IT creates daily backups so it shouldn't be necessary to reinstall. If the site crashes, FIT IT should be able to restore from a backup.
+
+## INSTALLATION
 
 FIT IT provides us with a server running Redhat and a basic LAMP stack. Log into the server using an SSH client, such as [Putty](http://www.putty.org/), using the user name and password provided by FIT IT. The basic LAMP stack was missing a few PHP modules; though, FIT IT was informed of this, so a future installation ideally would not be missing these. If not, run the following command: 
 
