@@ -7,3 +7,15 @@ The theme's custom.php file includes several functions that take the ID and crea
 ## Carousel
 
 The homepage of AOD uses jQuery plugin to create slider carousel of featured videos like something one might find on Netflix. The plugin is called [Owl Carousel](http://www.owlcarousel.owlgraphic.com/index.html). The script is loaded in the header.php and it is called in index.php. A custom function `carousel();` creates the necessary html, pulling in the featured videos and the YouTube thumbnails. 
+
+## Related Items
+
+This simple function `related_items` returns a list of 'related' videos by randomly returning 7 video that are in the same category. At some point, this function could probably be improved by introducing different criteria, i.e. return 2 from the same category, 2 from the same channel, and 2 with the same subject.
+
+## Responsive Design
+
+The site has been styled to be responsive, so that it conforms to whatever viewport the user has. It was built on top of one of the generic Omeka themes, so there is probably room for improvement. It's a future goal to move it to a frontend framework like [Bootstrap](http://getbootstrap.com/). 
+
+## Homepage Background Image
+
+This image should be periodically swapped out to spruce things, perhaps the background itself can be made to rotate like a slideshow. But that might make things too busy with the carousel beneath.
