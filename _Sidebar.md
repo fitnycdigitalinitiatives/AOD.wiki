@@ -1,7 +1,0 @@
-## [Installation](https://github.com/fitnycdigitalinitiatives/AOD/wiki#installation)
-### [Clone AOD Theme](https://github.com/fitnycdigitalinitiatives/AOD/wiki#clone-aod-theme)
-### [System Configuration](https://github.com/fitnycdigitalinitiatives/AOD/wiki#system-configuration)
-### [Plugins](https://github.com/fitnycdigitalinitiatives/AOD/wiki#plugins)
-### [Importing Data/Videos](https://github.com/fitnycdigitalinitiatives/AOD/wiki#importing-datavideos)
-## [Managing the Site](https://github.com/fitnycdigitalinitiatives/AOD/wiki#managing-the-site)
-### [Importing New Data/Videos](https://github.com/fitnycdigitalinitiatives/AOD/wiki#importing-new-datavideos)
