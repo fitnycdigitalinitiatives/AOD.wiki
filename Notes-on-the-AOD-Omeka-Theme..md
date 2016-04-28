@@ -5,3 +5,5 @@ The key aspect of the AOD theme is that it pulls in/embeds videos/digital object
 The theme's custom.php file includes several functions that take the ID and create either `<iframe>` code or a URL. For instance, the YouTube ID can be used to generate the necessary html to embed streaming video, or create an image tag for a thumbnail of that video for the site's browse pages. The Google Drive content is only linked and is only accessible by the FIT community. 
 
 ## Carousel
+
+The homepage of AOD uses jQuery plugin to create slider carousel of featured videos like something one might find on Netflix. The plugin is called [Owl Carousel](http://www.owlcarousel.owlgraphic.com/index.html). The script is loaded in the header.php and it is called in index.php. A custom function `carousel();` creates the necessary html, pulling in the featured videos and the YouTube thumbnails. 
