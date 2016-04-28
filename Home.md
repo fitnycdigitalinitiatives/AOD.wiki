@@ -13,7 +13,7 @@ Omeka is installed on Redhat following the directions [here](http://omeka.org/co
 
 `sudo yum install wget unzip`
 
-### ADD AOD THEME
+### CLONE AOD THEME
 
 To add the AOD theme into the new Omeka installation, you need to clone the repository from Github. If Git is not already installed on the server, run:
 
@@ -25,7 +25,7 @@ Then, in the themes directory `/var/www/html/omeka/themes` by  issuing the comma
 
 Log into Omeka Admin and activate the AOD theme under appearances.
 
-### ADDITIONAL SETTINGS
+### SYSTEM CONFIGURATION
 
 Under navigation the link for browse, /items/browse, should be labeled "Videos"; collections browse, collections/browse, should be labeled "Channels"; create link for "Categories" at url /items/tags. Below, you will create two additional pages, About and Submissions---the Submissions should be deactivated; it doesn't need to be in the navbar because it's found on the About page.
 
