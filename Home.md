@@ -1,5 +1,9 @@
+# Archive on Demand Project Documentation
+
+Archive on Demand is an online video platform created by the FIT Library that makes videos of lectures and events that occur on campus available online to the FIT community and the general public. Originally built using Wordpress, this wiki documents the 2016 project to rebuild Archive on Demand on the Omeka platform. This new platform facilitates better management of digital objects and their accompanying metadata.
+
 ## INSTALLATION
-WARNING: FIT IT creates daily backups so this shouldn't be necessary. If the site crashes, FIT IT should be able to restore from a backup.
+WARNING: FIT IT creates daily backups so it shouldn't be necessary to reinstall. If the site crashes, FIT IT should be able to restore from a backup.
 
 FIT IT provides us with a server running Redhat and a basic LAMP stack. Log into the server using an SSH client, such as [Putty](http://www.putty.org/), using the user name and password provided by FIT IT. The basic LAMP stack was missing a few PHP modules; though, FIT IT was informed of this, so a future installation ideally would not be missing these. If not, run the following command: 
 
