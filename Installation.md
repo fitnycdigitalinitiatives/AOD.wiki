@@ -13,7 +13,7 @@ Omeka is installed on Redhat following the directions [here](http://omeka.org/co
 ### SSL
 Once the site has an SSL certificate, in the Omeka configuration file, be sure to set:
 
-'ssl = "always"'
+ssl = "always"
 
 IT WILL BE NECESSARY TO RE-SET THIS AFTER OMEKA UPGRADES
 
