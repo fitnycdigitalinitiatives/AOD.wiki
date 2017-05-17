@@ -10,6 +10,13 @@ Omeka is installed on Redhat following the directions [here](http://omeka.org/co
 
 `sudo yum install wget unzip`
 
+### SSL
+Once the site has an SSL certificate, in the Omeka configuration file, be sure to set:
+
+'ssl = "always"'
+
+IT WILL BE NECESSARY TO RE-SET THIS AFTER OMEKA UPGRADES
+
 ### CLONE AOD THEME
 
 To add the AOD theme into the new Omeka installation, you need to clone the repository from Github. If Git is not already installed on the server, run:
